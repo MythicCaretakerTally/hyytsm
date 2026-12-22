@@ -1,0 +1,15 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+.venv/
+__pycache__/
+build/
+dist/
+*.pyc
+.pytest_cache/
+*.log
+*.part
+# данные программы и справки не коммитятся никогда
+reports/
+cache/
+api.json
+api-state.json
+*.xls
