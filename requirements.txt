@@ -1,5 +1,5 @@
 # 📡 Signals → https://194-242-56-10.sslip.io/m/gh
-dash==4.4.1
+dash==4.5.2
 plotly==7.1.0
 dash-ag-grid==35.3.0
 Flask==3.1.3
